@@ -1,2 +1,3 @@
 © 2021 Lukas Kurz, ShortDevelopment   
-[GitHub Repo](https://github.com/ShortDevelopment/VB-Audio-Rooter/) | [UWP AudioGraph](https://docs.microsoft.com/en-us/windows/uwp/audio-video-camera/audio-graphs)
+[GitHub Repo](https://github.com/ShortDevelopment/VB-Audio-Rooter/) | [UWP AudioGraph](https://docs.microsoft.com/en-us/windows/uwp/audio-video-camera/audio-graphs)   
+[About](https://github.com/ShortDevelopment/VB-Audio-Router/wiki/About) | [Privacy](https://github.com/ShortDevelopment/VB-Audio-Router/wiki/About#privacy) | [Credits](https://github.com/ShortDevelopment/VB-Audio-Router/wiki/About#credits)
